@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario Ventas</title>
+    <link rel="stylesheet" href="./FACTURA_UV.css">
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+</head>
+<body>
+<center>
+    <img src="https://cdn-icons-png.flaticon.com/512/689/689311.png" alt="Logo Tecnología" height="100px" width="100px">
+    <h1>FACTURA DE VENTAS DE COMPONENTES Y TECNOLOGÍA</h1>
+    <form action="" onsubmit="event.preventDefault();">
+        <table>
+            <caption>FACTURA DE VENTAS</caption>
+            <tr>
+                <th>Nombre Cliente</th>
+                <th><input type="text" name="nom_cli" id="nom_cli" size="20" required></th>
+                <th>Tipo de documento</th>
+                <th><select name="tp" id="tp">
+                    <option value="CC">CC</option>
+                    <option value="PPT">PPT</option>
+                    <option value="TI">TI</option>
+                </select></th>
+                <th>No.Documento</th>
+                <th><input type="text" name="num_doc" id="num_doc" size="25" required></th>
+            </tr>
+            <tr>
+                <th>Dirección</th>
+                <th><input type="text" name="dir" id="dir" size="20"></th>
+                <th>Teléfono</th>
+                <th><input type="text" name="tel" id="tel" size="20"></th>
+                <th>Empleado</th>
+                <th><input type="text" name="emp" id="emp" size="25"></th>
+            </tr>
+            <tr>
+                <th>REFERENCIA</th>
+                <th colspan="2">DESCRIPCIÓN</th>
+                <th>CANTIDAD</th>
+                <th>VALOR UNITARIO</th>
+                <th>SUBTOTAL</th>
+            </tr>
+            <tr>
+                <th>
+                    <select name="prod1" id="prod1" onchange="mostrar();">
+                        <option value="">Seleccionar</option>
+                        <option value="1200000">Smartphone Samsung Galaxy</option>
+                        <option value="2500000">Portátil HP Core i5</option>
+                        <option value="4500000">Consola de Videojuegos Next-Gen</option>
+                    </select>
+                </th>
+                <th colspan="2"><input type="text" name="desc01" id="desc01" size="40" readonly></th>
+                <th><input type="number" name="cant01" id="cant01" min="0" value="0" onchange="mostrar();" oninput="mostrar();"></th>
+                <th><input type="number" name="vau01" id="vau01" readonly></th>
+                <th><input type="text" name="vat01" id="vat01" readonly></th>
+            </tr>
+
+            <tr>
+                <th>
+                    <select name="prod2" id="prod2" onchange="mostrar();">
+                        <option value="">Seleccionar</option>
+                        <option value="1200000">Smartphone Samsung Galaxy</option>
+                        <option value="2500000">Portátil HP Core i5</option>
+                        <option value="4500000">Consola de Videojuegos Next-Gen</option>
+                    </select>
+                </th>
+                <th colspan="2"><input type="text" name="desc02" id="desc02" size="40" readonly></th>
+                <th><input type="number" name="cant02" id="cant02" min="0" value="0" onchange="mostrar();" oninput="mostrar();"></th>
+                <th><input type="number" name="vau02" id="vau02" readonly></th>
+                <th><input type="text" name="vat02" id="vat02" readonly></th>
+            </tr>
+            <tr>
+                <th>
+                    <select name="prod3" id="prod3" onchange="mostrar();">
+                        <option value="">Seleccionar</option>
+                        <option value="1200000">Smartphone Samsung Galaxy</option>
+                        <option value="2500000">Portátil HP Core i5</option>
+                        <option value="4500000">Consola de Videojuegos Next-Gen</option>
+                    </select>
+                </th>
+                <th colspan="2"><input type="text" name="desc03" id="desc03" size="40" readonly></th>
+                <th><input type="number" name="cant03" id="cant03" min="0" value="0" onchange="mostrar();" oninput="mostrar();"></th>
+                <th><input type="number" name="vau03" id="vau03" readonly></th>
+                <th><input type="text" name="vat03" id="vat03" readonly></th>
+            </tr>
+            
+            <tr>
+                <th colspan="6">COMPLEMENTOS Y GADGETS ADICIONALES</th>
+            </tr>
+            <tr>
+                <th colspan="2" rowspan="2">
+                    <img src="https://cdn-icons-png.flaticon.com/512/244/244210.png" alt="Mouse"><br>
+                    <input type="checkbox" name="checkbox1" id="checkbox1" onchange="mostrar();"> Mouse Óptico Inalámbrico $45.000
+                </th>
+                <th colspan="2" rowspan="2">
+                    <img src="https://cdn-icons-png.flaticon.com/512/3022/3022251.png" alt="Auriculares"><br>
+                    <input type="checkbox" name="checkbox2" id="checkbox2" onchange="mostrar();"> Auriculares Bluetooth Gamer $120.000
+                </th>
+                <th colspan="2" rowspan="2">
+                    <img src="https://cdn-icons-png.flaticon.com/512/900/900618.png" alt="Hub USB"><br>
+                    <input type="checkbox" name="checkbox3" id="checkbox3" onchange="mostrar();"> Adaptador Multiport USB-C $85.000
+                </th>
+            </tr>
+            <tr></tr>
+            <tr>
+                <th colspan="4">TOTAL ADICIONALES</th>
+                <th colspan="2"><input type="number" name="adic0" id="adic0" readonly></th>
+            </tr>
+            <tr>
+                <th colspan="2">FORMA DE PAGO</th>
+                <th colspan="2">
+                    <input type="radio" name="fp" id="radio1" value="Efectivo" onchange="mostrar();"> Efectivo (10% Desc.)
+                    <br>
+                    <input type="radio" name="fp" id="radio2" value="Nequi" onchange="mostrar();"> Nequi
+                    <br>
+                    <input type="radio" name="fp" id="radio3" value="TjCredito" onchange="mostrar();"> TjCredito
+                    <br>
+                </th>
+                <th>SUBTOTAL</th>
+                <td><input type="text" name="subt" id="subt" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th colspan="4" rowspan="3">OBSERVACIONES: ¡VERIFIQUE SUS DISPOSITIVOS ELECTRÓNICOS ANTES DE SALIR, CUENTAN CON 1 AÑO DE GARANTÍA DE FÁBRICA! 💻📱⚙️</th>
+                <th>IVA (19%)</th>
+                <td><input type="text" name="iva" id="iva" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th>DESCUENTO</th>
+                <td><input type="text" name="desc" id="desc" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th>NETO PAGO</th>
+                <td><input type="text" name="neto" id="neto" size="25" readonly></td>
+            </tr>
+            <tr>
+                <th colspan="2"><input type="reset" value="BORRAR" onclick="setTimeout(mostrar, 50);"></th>
+                <th colspan="4"><input type="submit" value="PROCESAR FACTURA" onclick="generar();"></th>
+            </tr>
+        </table>
+    </form>
+</center>
+<script src="./facturav.js"></script>    
+</body>
+</html>

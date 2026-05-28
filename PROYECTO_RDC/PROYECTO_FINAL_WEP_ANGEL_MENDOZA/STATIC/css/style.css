@@ -1,0 +1,87 @@
+body {
+    padding-top: 56px;
+    background-color: #0b0c10;
+}
+
+/* --- ESTILO AVANZADO Y ELEGANTE DEL CARRUSEL --- */
+.carousel-container-glow {
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(69, 243, 255, 0.25); /* Resplandor cian moderno */
+    border: 1px solid rgba(69, 243, 255, 0.2);
+}
+
+.carousel-item img {
+    height: 500px;
+    object-fit: cover;
+    filter: brightness(0.9) contrast(1.05); /* Incrementa el drama visual de las imágenes */
+}
+
+/* Regla responsiva adaptada del proyecto */
+.carousel-inner .carousel-item img {
+    height: 65vh; /* Ajuste balanceado para que no se coma toda la pantalla */
+    width: 100%;
+}
+
+/* --- ICONOS SOCIALES Y TESTIMONIALES --- */
+.social-icons a {
+    color: #45f3ff;
+    margin: 0 10px;
+    font-size: 1.5rem;
+    transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+    transform: scale(1.2);
+}
+
+.testimonial {
+    background-color: #1f2833;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border-left: 4px solid #45f3ff;
+}
+
+/* --- AJUSTE MAPA PRESERVADO CON ESTILO OSCURO --- */
+iframe {
+    width: 100%;
+    border: 0;
+    height: 350px;
+}
+
+/* --- MARQUEE --- */
+.marquee {
+  overflow: hidden;
+  position: relative;
+  background-color: #1f2833;
+  padding: 10px 0;
+}
+
+.marquee-content {
+  display: flex;
+  animation: marquee 30s linear infinite;
+}
+
+.marquee-content img {
+  max-height: 50px;
+  object-fit: contain;
+  margin: 0 20px;
+  filter: grayscale(100%) brightness(200%); /* Hace que logos externos armonicen con el entorno */
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+
+

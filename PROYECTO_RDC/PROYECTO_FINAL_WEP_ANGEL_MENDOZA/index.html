@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Web 2026 | Tecno-Hub</title>
+    
+    <link rel="stylesheet" href="./static/css/estilos.css">
+    <link rel="stylesheet" href="./STATIC/css/style.css">
+    
+    <script src="https://kit.fontawesome.com/a1124a3708.js" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <style>
+        /* Estilos base refinados para diseño oscuro */
+        body { 
+            padding-top: 56px; 
+            background-color: #0b0c10; 
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        /* Contenedor elegante para títulos */
+        .tech-title {
+            color: #45f3ff;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-shadow: 0 0 10px rgba(69, 243, 255, 0.3);
+        }
+        /* Barra de navegación Premium */
+        .navbar-custom {
+            background-color: #0b0c10 !important;
+            border-bottom: 2px solid #1f2833;
+        }
+        /* Estilo interactivo para las tarjetas */
+        .card-tech {
+            background-color: #1f2833 !important;
+            border: 1px solid #45f3ff !important;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-tech:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(69, 243, 255, 0.2);
+        }
+        .card-tech h5 {
+            color: #45f3ff;
+        }
+        .card-tech p {
+            color: #c5c6c7;
+        }
+        /* Botones cibernéticos */
+        .btn-tech {
+            background: linear-gradient(45deg, #1f2833, #0b0c10);
+            border: 1px solid #45f3ff;
+            color: #45f3ff;
+            transition: all 0.3s ease;
+        }
+        .btn-tech:hover {
+            background: #45f3ff;
+            color: #0b0c10;
+            box-shadow: 0 0 15px #45f3ff;
+            font-weight: bold;
+        }
+        /* Footer Oscuro */
+        footer { 
+            background-color: #0b0c10; 
+            color: #c5c6c7;
+            border-top: 2px solid #1f2833;
+        }
+        footer i:hover {
+            color: #45f3ff;
+            transition: color 0.3s;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-custom fixed-top shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold text-info" href="#" style="text-shadow: 0 0 8px #45f3ff;">PROYECTO 2026</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item"><a class="nav-link active" href="./index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-info" href="#" id="dropMerc" role="button" data-bs-toggle="dropdown">
+                            Mercancías
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark">
+                            <li><a class="dropdown-item" href="#samsung">Celulares Samsung</a></li>
+                            <li><a class="dropdown-item" href="#portatiles">Portátiles</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#tesla">Innovación Tesla</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#servicios">Contenido</a></li>
+                    <li class="nav-item"><a class="nav-link" href="./templates/programas.html">Regístrate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                </ul>
+                
+                <ul class="navbar-nav ms-auto flex-row">
+                    <li class="nav-item me-3">
+                        <a class="nav-link text-white fs-5" href="../factura/FACTURA_VENTAS.html" aria-label="Ver Factura">
+                            <i class="fa-solid fa-file-invoice-dollar text-info"></i>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fs-5" href="../carrito/carrito.html" aria-label="Carrito de compras">
+                            <i class="fa-solid fa-cart-shopping text-info"></i>
+                        </a>
+                    </li>
+                </ul>
+                
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-4">
+        <div id="carouselExampleIndicators" class="carousel slide carousel-container-glow" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://img-cdn.inc.com/image/upload/f_webp,q_auto,c_fit/vip/2025/08/tesla-robot-inc-GettyImages-2227354892.jpg" class="d-block w-100" alt="Sala informática">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.fayerwayer.com/resizer/v2/EEPDDDCB4ZAVFBW6E42VUF5OJY.jpeg?smart=true&auth=9e3ad994fab9212573e7e09cd342223670c9c765fdd8ca2e1e61c3bcd75d555d&width=1600&height=900" class="d-block w-100" alt="Tecnología 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://www.santanderopenacademy.com/es/blog/ventajas-y-desventajas-de-la-tecnologia/_jcr_content/root/container/responsivegrid/image_688851163.coreimg.jpeg/1711962604161/ventajas-y-desventajas-de-la-tecnologia-3.jpeg" class="d-block w-100" alt="Tecnología 3">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+
+    <section id="servicios" class="container py-5">
+        <h2 class="text-center mb-5 tech-title">Adéntrate y Descubre Nuestros Mejores Productos</h2>
+        <div class="row g-4">
+            <div id="samsung" class="col-md-4">
+                <div class="card h-100 shadow card-tech">
+                    <img src="https://i.pinimg.com/736x/8e/4f/83/8e4f83d0eed9f9ff3b6cc7ef334deb15.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h5>Venta de Celulares</h5>
+                            <p>Los mejores equipos Samsung del mercado.</p>
+                        </div>
+                        <a href="./templates/productos.html" class="btn btn-tech w-100 mt-3">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="portatiles" class="col-md-4">
+                <div class="card h-100 shadow card-tech">
+                    <img src="https://i.pinimg.com/1200x/7a/d6/43/7ad643f2dedb3f6ab4978acbaead8749.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h5>Accesorios Tecnológicos</h5>
+                            <p>Productos que te pueden gustar.</p>
+                        </div>
+                        <a href="./templates/productos.html" class="btn btn-tech w-100 mt-3">Ver más</a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="tesla" class="col-md-4">
+                <div class="card h-100 shadow card-tech">
+                    <img src="https://i.pinimg.com/736x/8d/13/77/8d1377df50ab31fd619f01ef64af7475.jpg" class="card-img-top">
+                    <div class="card-body d-flex flex-column justify-content-between">
+                        <div>
+                            <h5>Innovación Tesla</h5>
+                            <p>Robótica avanzada y mantenimiento IA.</p>
+                        </div>
+                        <a href="./templates/tesla.html" class="btn btn-tech w-100 mt-3">Ver más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="contacto" class="container py-5">
+        <h3 class="text-center mb-4 tech-title">Nuestra Ubicación</h3>
+        <div class="ratio ratio-21x9 shadow rounded overflow-hidden" style="border: 1px solid #1f2833; box-shadow: 0 0 15px rgba(69, 243, 255, 0.1) !important;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127233.16104273069!2d-74.1531776957388!3d4.678484914197368!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9bfd2da6cb29%3A0x239d6fac713c02b3!2zQm9nb3TDoA!5e0!3m2!1ses!2sco!4v1710000000000!5m2!1ses!2sco" style="border:0; filter: invert(90%) hue-rotate(180deg);" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </div>
+
+    <footer class="py-4 text-center">
+        <div class="container">
+            <p class="mb-0">© Todos los derechos reservados @std 2026 | Bogotá, Colombia</p>
+            <div class="mt-2 fs-4">
+                <i class="fab fa-facebook mx-2" style="cursor:pointer"></i>
+                <i class="fab fa-instagram mx-2" style="cursor:pointer"></i>
+                <i class="fab fa-twitter mx-2" style="cursor:pointer"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
